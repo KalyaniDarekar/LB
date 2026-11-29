@@ -6,7 +6,7 @@ int Maximum(int Arr[] , int iLength)
 int iCnt = 0;
 int iMax= 0;
 
-iMax = Arr[0]; 
+iMax = Arr[0];  // industrial change
 
 for (iCnt= 0; iCnt< iLength ; iCnt++)
 {
