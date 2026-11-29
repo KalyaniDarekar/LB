@@ -1,11 +1,11 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int Maximum(int Arr[] , int iLength)
-{
-int iCnt = 0;
-int iMax= 0;
 
+void MaxMin(int Arr [], int iLength)
+{
+int iMin = 0 , iCnt = 0;
+int iMax = 0;
 
 for (iCnt= 0 , iMax = Arr[0]; iCnt< iLength ; iCnt++)
 {
@@ -16,16 +16,6 @@ for (iCnt= 0 , iMax = Arr[0]; iCnt< iLength ; iCnt++)
    }
    
 }
-
-return iMax;
-
-}
-
-int Minimum(int Arr[] , int iLength)
-{
-int iCnt = 0;
-int iMin = 0 ; 
-
 
 for (iCnt= 0, iMin = Arr[0]; iCnt< iLength ; iCnt++)
 {
@@ -38,19 +28,8 @@ for (iCnt= 0, iMin = Arr[0]; iCnt< iLength ; iCnt++)
    
 }
 
-return iMin;
-
-}
-void MaxMin(int Arr [], int iLength)
-{
-int iMin = 0;
-int iMax = 0;
-iMax =Maximum(Arr,iLength);
-iMin = Minimum(Arr,iLength);
 
 printf("Maximum element is  : %d\n ",iMax);
-
- 
 printf("Minimum element is  : %d\n ",iMin);
 }
 
