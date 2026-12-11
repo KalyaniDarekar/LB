@@ -1,10 +1,10 @@
 #include<stdio.h>
 #include<stdlib.h>
 
-// Itearation using while
+
 void Display()
 {
-    int iCnt = 0;
+   auto int iCnt = 0;  // issue due to auto storage class specifier in C11 standard
 
     iCnt = 1;
 
