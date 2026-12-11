@@ -12,7 +12,6 @@ while(iCnt <=3 )
      printf("Jay Ganesh \n");
      iCnt++;
 }
-
 }
 
 int main()
