@@ -3,14 +3,11 @@
 // with typedef
 
 #pragma pack(1)
-struct node
+typedef struct node
 {
     int data;              
     struct node *next;     
-};                         
-typedef struct node NODE;
-typedef struct node* PNODE;
-typedef struct node ** PPNODE;
+}NODE,*PNODE,**PPNODE;                         
 
 int main ()
 {
