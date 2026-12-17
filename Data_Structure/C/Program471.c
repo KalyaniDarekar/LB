@@ -14,5 +14,5 @@ int main ()
   printf("%d \n",sizeof(obj));
 
 
-    return EXIT_SUCCESS;;
+    return EXIT_SUCCESS;
 }

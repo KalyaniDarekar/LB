@@ -10,9 +10,7 @@ struct node
 
 int main ()
 {
-  struct node obj1;
-  struct node obj2;
-  struct node obj3;
+  struct node obj1,obj2,obj3;
 
     obj1.data = 11;
     obj2.data = 21;
