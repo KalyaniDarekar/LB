@@ -24,12 +24,43 @@ class SinglyLL
          iCount = 0;
        }
        void InsertFirst(int iNo)
-       {
+       { 
+        PNODE newn = NULL;
+        newn = new NODE();
+
+        newn->data = iNo;
+        newn->next = NULL;
+
+        if(first == NULL)
+        {
+          first = newn;
+        }
+        else
+        {
+          newn ->next= first;
+          first = newn;
+        }
+        iCount++;
         
        }
         void InsertLast(int iNo)
        {
+        PNODE newn = NULL;
+        newn = new NODE();
 
+        newn->data = iNo;
+        newn->next = NULL;
+
+        if(first == NULL)
+        {
+          first = newn;
+        }
+        else
+        {
+
+        }
+        iCount++;
+        
        }
         void InsertAtPos(int iNo,int iPos)
        {
@@ -37,6 +68,8 @@ class SinglyLL
        }
        void DeleteFirst()
        {
+        
+
 
        }
         void DeleteLast()
@@ -60,7 +93,16 @@ class SinglyLL
 
 int main()
 {
+  int iRet = 0;
   SinglyLL obj;
+
+  obj.InsertFirst(51);
+  obj.InsertFirst(51);
+  obj.InsertFirst(51);
+
+  obj.Display();
+  iRet = obj.Count();
+  cout<<"Number of Nodes : "<<iRet<<endl;
 
 
 
