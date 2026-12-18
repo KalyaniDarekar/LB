@@ -12,6 +12,10 @@ void InsertFirst(PPNODE first,int iNo)
 {
   //Logic
 }
+void InsertLast(PPNODE first,int iNo)
+{
+  //Logic
+}
 int main()
 { 
     PNODE head = NULL;
@@ -19,6 +23,9 @@ int main()
     InsertFirst(&head,21);
     InsertFirst(&head,11);
 
+    InsertLast(&head,101);
+    InsertLast(&head,111);
+    InsertLast(&head,121);
 
     return EXIT_SUCCESS;
 }
