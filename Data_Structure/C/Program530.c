@@ -73,6 +73,15 @@ void DeleteAtPos(PPNODE first,PPNODE last,int iPos)
 void Display(PNODE first ,PNODE last)
 {
 
+ do
+ {
+    printf("| %d | ->",first->data);
+    first = first ->next;
+ } while(first != last->next);
+
+ printf("\n");
+
+ 
 }
 int Count(PNODE first ,PNODE last)
 {
