@@ -2,6 +2,7 @@
 #include<stdlib.h>
 #include<fcntl.h>   // file control
 #include<unistd.h>  //Universal standard
+#include<string.h>
 
 int main()
 
@@ -19,7 +20,7 @@ int main()
  else
  {
   printf("files get successfully open with fd: %d\n",fd);
-  write(fd,Arr,13);
+  write(fd,Arr,strlen(Arr));
 
   close(fd);
  }

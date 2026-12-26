@@ -1,0 +1,29 @@
+#include <stdio.h>
+#include<stdlib.h>
+#include<fcntl.h>   // file control
+#include<unistd.h>  //Universal standard
+#include<string.h>
+
+int main()
+
+{
+ int fd = 0;
+ char Arr[20] = {'\0'};
+ fd = open("lb.txt",O_RDONLY);
+
+ if (fd == -1)
+ {
+  printf("Ubable to oprn file");
+  return EXIT_FAILURE;
+
+ }
+ else
+ {
+  printf("files get successfully open with fd: %d\n",fd);
+  read(fd,Arr,10);
+  printf("Data from file :%s \n",Arr);
+
+  close(fd);
+ }
+   return EXIT_SUCCESS;
+}
