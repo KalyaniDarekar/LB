@@ -2,7 +2,7 @@ import java.io.*;
 class Program631
 {
   public static void main(String[] args) {
-    File fobj= new File("PPA.txt");
+    File fobj= new File("lb.txt");
    if(fobj.exists() )
    {
     System.out.println("File is present in current directory");
