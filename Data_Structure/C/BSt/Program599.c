@@ -1,0 +1,72 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+struct node 
+{
+int data;                      
+struct node *lchild;
+struct node *rchild;
+};
+typedef struct node NODE;
+typedef struct node * PNODE;
+typedef struct node **PPNODE;
+
+void Insert(PPNODE first ,int iNo)
+{
+   PNODE newn = NULL;
+   newn = (PNODE)malloc(sizeof(NODE));
+   PNODE temp = NULL;
+
+
+   newn->data = iNo;
+   newn->lchild = NULL;
+   newn->rchild = NULL;
+
+   if(*first == NULL)  // tree is empty
+   {
+    *first = newn;
+   }
+   else //tree contain at least one node 
+   {
+     temp = *first;
+     while(1)
+     {
+        if(iNo ==temp->data)   // Duplicate element
+        {
+            printf("Unable to insert: Duplicata elements\n");
+            free(newn);
+            break;
+        }
+        else if(iNo<temp->data)   // Data is smaller
+        {
+          if(temp->lchild == NULL)
+          {
+            temp->lchild = newn;
+            break;
+          }
+          temp = temp->lchild;
+        }
+        else if (iNo>temp->data)  // Data is bigger
+        {
+         if(temp->rchild == NULL)
+          {
+            temp->rchild = newn;
+            break;
+          }
+          temp = temp->rchild;
+        }
+       
+   }
+
+   }
+}
+int main() 
+{
+    PNODE head = NULL;
+
+    Insert(&head,21);
+    Insert(&head,11);
+    Insert(&head,51);
+
+    return EXIT_SUCCESS;
+}
