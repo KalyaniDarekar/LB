@@ -1,0 +1,35 @@
+
+import java.io.*;
+import java.util.*;
+class Program677
+{
+  public static void main(String A[])throws Exception
+  { 
+
+    File SrcFile = null,DestFile = null;
+    FileInputStream  fiobj= null;
+    FileOutputStream foobj = null;
+
+   Scanner scanner = new Scanner(System.in);
+   String SrcFileName = null,DestFileName = null;
+   System.out.println("Enter the name of source file :");
+   SrcFileName = scanner.nextLine();
+
+   System.out.println("Enter the name of Destination file :");
+   DestFileName = scanner.nextLine();
+
+   SrcFile = new File(SrcFileName);
+   DestFile = new File (DestFileName); 
+   if(!SrcFile.exists())
+   {
+    System.out.println("Unable to pproceed as source file is missing");
+    return ;
+   }
+   
+   DestFile.createNewFile();
+
+   
+   
+
+  }
+}
