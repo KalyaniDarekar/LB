@@ -2,7 +2,7 @@
 import java.io.*;
 import java.nio.Buffer;
 import java.util.*;
-class Program686
+class Program688
 {
   public static void main(String A[])throws Exception
   { 
@@ -16,7 +16,7 @@ class Program686
     {
       File PackObj = new File(PackFileName);
       PackObj.createNewFile();
-      FilterOutputStream foobj = new FilterOutputStream(PackObj);
+      FileOutputStream foobj = new FileOutputStream(PackObj);
       System.out.println("Folder is present ");
 
       File fArr[] = fobj.listFiles();
